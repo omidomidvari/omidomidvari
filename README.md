@@ -1,15 +1,28 @@
-# homemovie offical readme
-(c) 2026 homemovie 
+### Hi, I'm Homemovie (`@omidomidvari`) 👋
 
+I build low-level developer tools, virtual machines, and browser runtimes in **TypeScript** and **JavaScript**.
 
-- 🔭 I’m currently working on the newest update in duckcraft
-- 🌱 I’m currently learning tons of wasm node.js java javascript html css and teavm and gradle
-- 🤔 I’m looking for help with duckcraft to go on to be teavm
-- 💬 Ask me about how i make duckcraft instances virtualized using "iframe but its js"
-# about homemovie
-story: at first i used scratch to make simple games but then i made whole scratch movies with at the start always saying homemovie
-but since i liked to code i thought why dont i make software with the branding Homemovie?
-then i learned js and html then... all of this started.
-=====
-so if you would like to help on any of my projects go and help me! 
-by the way if you see me on kyptycmc or archmc, my name is hushedword.
+<p>
+  <a href="https://omidomidvari[DOT]github[DOT]io/nebulavm/document/index[DOT]html"><kbd> 🟢 <b>FEATURED PROJECT</b> — Try NebulaVM Live in Browser </kbd></a>
+  <a href="https://github[DOT]com/omidomidvari/nebulavm"><kbd> 📦 <b>SOURCE CODE</b> — omidomidvari/nebulavm </kbd></a>
+</p>
+
+---
+
+### 🚀 Featured Project: [NebulaVM](https://github[DOT]com/omidomidvari/nebulavm)
+An 8-bit CPU emulator, two-pass bytecode assembler, and browser canvas runtime written from scratch in TypeScript.
+- **8-Bit Architecture:** Registers `A` & `B`, Zero/Carry flags, and 256 bytes of flat linear RAM.
+- **Browser Sandbox:** Live hex memory viewer, step-by-step debugger, and memory-mapped canvas output (`RAM[255]`).
+- **Container Exporters:** One-command CLI (`nebulassembler`) to package assembly programs into Docker and Kubernetes bundles.
+
+---
+
+### 🛠️ Tech & Focus Areas
+<p>
+  <kbd> TypeScript </kbd>
+  <kbd> JavaScript </kbd>
+  <kbd> Node.js </kbd>
+  <kbd> Virtual Machines &amp; Emulators </kbd>
+  <kbd> Compilers &amp; Assemblers </kbd>
+  <kbd> Docker &amp; Kubernetes </kbd>
+</p>
